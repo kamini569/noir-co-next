@@ -1,0 +1,1 @@
+export function ShopHeader(){return <header className="shop-header"><a className="wordmark" href="/">NOIR &amp; CO<small>FUDGE HOUSE</small></a><nav className="header-links"><a href="/menu">Menu</a><a href="/cart">Cart</a><a href="/">Home</a></nav></header>}
